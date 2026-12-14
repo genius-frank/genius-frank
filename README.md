@@ -18,8 +18,8 @@ I build fast, reliable websites, custom web applications, and serverless busines
 🚀 Featured Project
 
 • ComboPads — Full-stack real estate and estate rental management system featuring property listings, tenant lead capture, and a serverless admin dashboard.
-Skanipay - A full payment system that makes payment through mpesa to be easy through scanning then numbers
-Duka_smart-pro - a system that organize your duka for you through managing your expenses rate and calculating loss and profit
+Skanipay - A full payment system that makes payment through mpesa to be easy through scanning then numbers.
+Duka_smart-pro - a system that organize your duka for you through managing your expenses rate and calculating loss and profit.
 📬 Available for Freelance & Remote Work
 
 Looking for a developer for a new website, web app, or quick technical fix? Reach out via GitHub or connect with me directly to discuss your project.
